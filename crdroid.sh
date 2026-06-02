@@ -1,7 +1,7 @@
 rm -rf .repo/local_manifests
 
 # Repo init CrDroid 15
-repo init -u https://github.com/crdroidandroid/android -b 15.0 --depth=1
+repo init -u https://github.com/crdroidandroid/android -b 15.0 --git-lfs
 
 rm -rf prebuilts/clang/host/linux-x86
 
